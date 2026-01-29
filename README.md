@@ -82,3 +82,4 @@ chmod +x *.sh
 ## О создателе: 
 ### **Автор:** [allmuted](https://github.com/a11mut3d)
 ### **Телеграмм-канал:** https://t.me/rootlocalhostvibe
+### Mute Ecosystem
