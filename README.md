@@ -79,7 +79,5 @@ chmod +x *.sh
 - **Безопасное хранение:** Все данные в локальном JSON-файле
 - **Экранирование HTML:** Защита от инъекций в уведомлениях
 - **Проверка форматов:** Валидация адресов перед сохранением
-## О создателе: 
-### **Автор:** [allmuted](https://github.com/a11mut3d)
-### **Телеграмм-канал:** https://t.me/rootlocalhostvibe
-### Mute Ecosystem
+## О создателе:
+### [Mute Ecosystem](https://a11mut3d.github.io/MuteEcosystem/)
